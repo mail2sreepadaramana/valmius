@@ -1,0 +1,613 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Valmius | Customer Service Training & Practice Hub — Estonia</title>
+    <meta name="description" content="Loyalty is won or lost in the hard conversations. Valmius equips Baltic and European support teams with practical, real-world scenario training.">
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Playfair+Display:ital,wght@0,600;0,700;1,600&display=swap" rel="stylesheet">
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    fontFamily: {
+                        sans: ['Inter', 'sans-serif'],
+                        serif: ['Playfair Display', 'serif'],
+                    },
+                    colors: {
+                        brand: {
+                            dark: '#04291E',
+                            forest: '#093B2C',
+                            accent: '#78B932',
+                            accentHover: '#669E29',
+                            cream: '#F9F8F4',
+                            warm: '#F2EFE9',
+                            charcoal: '#1A1C1A',
+                        }
+                    }
+                }
+            }
+        }
+    </script>
+    <style>
+        .hero-pattern {
+            background-color: #04291E;
+            background-image: radial-gradient(circle at 80% 50%, rgba(120, 185, 50, 0.08) 0%, transparent 60%);
+        }
+        .card-hover {
+            transition: all 0.25s cubic-bezier(0.4, 0, 0.2, 1);
+        }
+        .card-hover:hover {
+            transform: translateY(-4px);
+            box-shadow: 0 20px 25px -5px rgba(4, 41, 30, 0.08), 0 8px 10px -6px rgba(4, 41, 30, 0.04);
+        }
+    </style>
+</head>
+<body class="bg-brand-cream text-slate-900 font-sans antialiased selection:bg-brand-accent selection:text-white">
+
+    <!-- Top Navigation Bar -->
+    <header class="sticky top-0 z-40 bg-white/95 backdrop-blur-md border-b border-slate-200/80">
+        <div class="max-w-7xl mx-auto px-6 h-20 flex items-center justify-between">
+            <a href="#" class="flex items-center gap-2.5">
+                <div class="w-9 h-9 rounded-lg bg-brand-dark flex items-center justify-center text-white font-serif font-bold text-xl">V</div>
+                <div>
+                    <span class="font-serif font-bold text-2xl tracking-tight text-brand-dark block leading-none">Valmius</span>
+                    <span class="text-[10px] uppercase tracking-[0.2em] text-slate-500 font-semibold block mt-0.5">Estonia · CX Training</span>
+                </div>
+            </a>
+
+            <nav class="hidden md:flex items-center gap-8 text-sm font-medium text-slate-700">
+                <a href="#programs" class="hover:text-brand-dark transition-colors">Programs</a>
+                <a href="#topics" class="hover:text-brand-dark transition-colors">Explore Topics</a>
+                <a href="#practice" class="hover:text-brand-dark transition-colors">Practice Hub</a>
+                <a href="#about" class="hover:text-brand-dark transition-colors">About Irina</a>
+                <a href="#insights" class="hover:text-brand-dark transition-colors">Research</a>
+            </nav>
+
+            <div class="flex items-center gap-3">
+                <a href="#practice" class="hidden sm:inline-flex text-sm font-semibold text-brand-dark hover:text-brand-forest px-4 py-2 transition-colors">Start Practicing</a>
+                <a href="#contact" class="inline-flex items-center justify-center bg-brand-accent hover:bg-brand-accentHover text-brand-dark font-semibold text-sm px-5 py-2.5 rounded-lg transition-all shadow-sm">
+                    Let's Talk
+                </a>
+            </div>
+        </div>
+    </header>
+
+    <!-- Hero Section -->
+    <section class="hero-pattern text-white overflow-hidden">
+        <div class="max-w-7xl mx-auto px-6 py-20 lg:py-28 grid lg:grid-cols-12 gap-12 items-center">
+            <div class="lg:col-span-7 space-y-6">
+                <div class="inline-flex items-center gap-2 px-3.5 py-1.5 rounded-full bg-white/10 border border-white/15 text-xs font-semibold tracking-wide text-brand-accent">
+                    <span class="w-2 h-2 rounded-full bg-brand-accent"></span>
+                    Born from "CS Without Fluff" Workshops · Tallinn, Estonia
+                </div>
+                <h1 class="font-serif text-4xl sm:text-5xl lg:text-[58px] font-bold leading-[1.1] tracking-tight">
+                    Loyalty is won or lost in the hard conversations.
+                </h1>
+                <p class="text-lg sm:text-xl text-slate-200 leading-relaxed max-w-2xl">
+                    The greatest growth opportunity for your business is with the customers you already have. Valmius equips support teams to handle difficult interactions with Compassion, Ownership, and Clarity.
+                </p>
+                
+                <div class="flex flex-wrap items-center gap-4 pt-4">
+                    <a href="#practice" class="inline-flex items-center justify-center bg-brand-accent hover:bg-brand-accentHover text-brand-dark font-bold px-7 py-3.5 rounded-lg transition-all shadow-lg shadow-brand-accent/20">
+                        Start Practicing Now
+                        <svg class="w-4 h-4 ml-2" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2.5" d="M14 5l7 7m0 0l-7 7m7-7H3"/></svg>
+                    </a>
+                    <a href="#topics" class="inline-flex items-center justify-center bg-white/10 hover:bg-white/15 border border-white/20 text-white font-semibold px-7 py-3.5 rounded-lg transition-all">
+                        Explore Topics & Research
+                    </a>
+                </div>
+            </div>
+
+            <div class="lg:col-span-5 flex justify-center lg:justify-end">
+                <div class="relative w-72 h-72 sm:w-96 sm:h-96">
+                    <div class="absolute inset-0 rounded-full bg-brand-accent/20 blur-2xl"></div>
+                    <img src="https://images.unsplash.com/photo-1573496359142-b8d87734a5a2?auto=format&fit=crop&w=800&q=80" 
+                         alt="Customer Service Specialist" 
+                         class="relative w-full h-full object-cover rounded-full border-4 border-brand-accent/40 shadow-2xl">
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Research Stats Bar -->
+    <section class="bg-brand-forest text-white border-t border-white/10">
+        <div class="max-w-7xl mx-auto px-6 py-8 grid md:grid-cols-3 gap-6 divide-y md:divide-y-0 md:divide-x divide-white/10">
+            <div class="pt-4 md:pt-0 md:px-6 text-center md:text-left">
+                <div class="text-3xl font-serif font-bold text-brand-accent">+47%</div>
+                <p class="text-sm text-slate-200 mt-1">Revenue increase achieved by repositioning customer service from a cost center to a profit center (Padgett-Thompson case study).</p>
+            </div>
+            <div class="pt-4 md:pt-0 md:px-6 text-center md:text-left">
+                <div class="text-3xl font-serif font-bold text-brand-accent">85%</div>
+                <p class="text-sm text-slate-200 mt-1">B2B customers agree that their experience with a business is just as important as the product or service.</p>
+            </div>
+            <div class="pt-4 md:pt-0 md:px-6 text-center md:text-left">
+                <div class="text-3xl font-serif font-bold text-brand-accent">61%</div>
+                <p class="text-sm text-slate-200 mt-1">Switch service providers primarily due to poor service quality—not price (Accenture US/UK study).</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Explore Customer Experience & Service Training by Topic (Clickable Articles) -->
+    <section id="topics" class="py-24 bg-brand-cream border-b border-slate-200">
+        <div class="max-w-7xl mx-auto px-6">
+            <div class="flex flex-col md:flex-row md:items-end justify-between mb-12 gap-4">
+                <div>
+                    <h2 class="font-serif text-3xl sm:text-4xl font-bold text-brand-dark">
+                        Explore customer experience and service training <span class="italic font-normal">by topic</span>
+                    </h2>
+                    <p class="text-slate-600 mt-2">Six core areas that carry our curriculum. Click any topic to read the full research article and program framework.</p>
+                </div>
+            </div>
+
+            <div class="grid md:grid-cols-2 lg:grid-cols-3 gap-5">
+                <!-- Topic 1 -->
+                <button onclick="openArticle('profit-center')" class="text-left bg-white p-6 rounded-xl border border-slate-200 hover:border-brand-forest card-hover flex items-center justify-between group">
+                    <div class="flex items-center gap-4">
+                        <div class="w-12 h-12 rounded-xl bg-emerald-50 text-brand-forest flex items-center justify-center shrink-0">
+                            <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="1.8" d="M9 12l2 2 4-4m5.618-4.016A11.955 11.955 0 0112 2.944a11.955 11.955 0 01-8.618 3.04A12.02 12.02 0 003 9c0 5.591 3.824 10.29 9 11.622 5.176-1.332 9-6.03 9-11.622 0-1.042-.133-2.052-.382-3.016z"/></svg>
+                        </div>
+                        <div>
+                            <h3 class="font-bold text-brand-dark text-base group-hover:text-brand-forest transition-colors">Customer Service</h3>
+                            <p class="text-[11px] uppercase tracking-wider text-slate-500 font-semibold mt-0.5">Read Case Study · 47% ROI</p>
+                        </div>
+                    </div>
+                    <span class="text-slate-400 group-hover:text-brand-dark group-hover:translate-x-1 transition-all">→</span>
+                </button>
+
+                <!-- Topic 2 -->
+                <button onclick="openArticle('loyalty')" class="text-left bg-white p-6 rounded-xl border border-slate-200 hover:border-brand-forest card-hover flex items-center justify-between group">
+                    <div class="flex items-center gap-4">
+                        <div class="w-12 h-12 rounded-xl bg-emerald-50 text-brand-forest flex items-center justify-center shrink-0">
+                            <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="1.8" d="M4.318 6.318a4.5 4.5 0 000 6.364L12 20.364l7.682-7.682a4.5 4.5 0 00-6.364-6.364L12 7.636l-1.318-1.318a4.5 4.5 0 00-6.364 0z"/></svg>
+                        </div>
+                        <div>
+                            <h3 class="font-bold text-brand-dark text-base group-hover:text-brand-forest transition-colors">Customer Success & Retention</h3>
+                            <p class="text-[11px] uppercase tracking-wider text-slate-500 font-semibold mt-0.5">Read Article · Loyalty Playbook</p>
+                        </div>
+                    </div>
+                    <span class="text-slate-400 group-hover:text-brand-dark group-hover:translate-x-1 transition-all">→</span>
+                </button>
+
+                <!-- Topic 3 -->
+                <button onclick="openArticle('cx-strategy')" class="text-left bg-white p-6 rounded-xl border border-slate-200 hover:border-brand-forest card-hover flex items-center justify-between group">
+                    <div class="flex items-center gap-4">
+                        <div class="w-12 h-12 rounded-xl bg-emerald-50 text-brand-forest flex items-center justify-center shrink-0">
+                            <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="1.8" d="M9 20l-5.447-2.724A1 1 0 013 16.382V5.618a1 1 0 011.447-.894L9 7m0 13l6-3m-6 3V7m6 10l4.553 2.276A1 1 0 0021 18.382V7.618a1 1 0 00-.553-.894L15 4m0 13V4m0 0L9 7"/></svg>
+                        </div>
+                        <div>
+                            <h3 class="font-bold text-brand-dark text-base group-hover:text-brand-forest transition-colors">CX Strategy & Journey Design</h3>
+                            <p class="text-[11px] uppercase tracking-wider text-slate-500 font-semibold mt-0.5">Read Article · Lifecycle View</p>
+                        </div>
+                    </div>
+                    <span class="text-slate-400 group-hover:text-brand-dark group-hover:translate-x-1 transition-all">→</span>
+                </button>
+
+                <!-- Topic 4 -->
+                <button onclick="openArticle('helpdesk')" class="text-left bg-white p-6 rounded-xl border border-slate-200 hover:border-brand-forest card-hover flex items-center justify-between group">
+                    <div class="flex items-center gap-4">
+                        <div class="w-12 h-12 rounded-xl bg-emerald-50 text-brand-forest flex items-center justify-center shrink-0">
+                            <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="1.8" d="M18.364 5.636l-3.536 3.536m0 5.656l3.536 3.536M9.172 9.172L5.636 5.636m3.536 9.192l-3.536 3.536M21 12a9 9 0 11-18 0 9 9 0 0118 0zm-5 0a4 4 0 11-8 0 4 4 0 018 0z"/></svg>
+                        </div>
+                        <div>
+                            <h3 class="font-bold text-brand-dark text-base group-hover:text-brand-forest transition-colors">Help Desk Operations</h3>
+                            <p class="text-[11px] uppercase tracking-wider text-slate-500 font-semibold mt-0.5">Read Article · SLA & Efficiency</p>
+                        </div>
+                    </div>
+                    <span class="text-slate-400 group-hover:text-brand-dark group-hover:translate-x-1 transition-all">→</span>
+                </button>
+
+                <!-- Topic 5 -->
+                <button onclick="openArticle('complaints')" class="text-left bg-white p-6 rounded-xl border border-slate-200 hover:border-brand-forest card-hover flex items-center justify-between group">
+                    <div class="flex items-center gap-4">
+                        <div class="w-12 h-12 rounded-xl bg-emerald-50 text-brand-forest flex items-center justify-center shrink-0">
+                            <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="1.8" d="M12 8v4m0 4h.01M21 12a9 9 0 11-18 0 9 9 0 0118 0z"/></svg>
+                        </div>
+                        <div>
+                            <h3 class="font-bold text-brand-dark text-base group-hover:text-brand-forest transition-colors">Customer Complaint Handling</h3>
+                            <p class="text-[11px] uppercase tracking-wider text-slate-500 font-semibold mt-0.5">Read Article · De-escalation</p>
+                        </div>
+                    </div>
+                    <span class="text-slate-400 group-hover:text-brand-dark group-hover:translate-x-1 transition-all">→</span>
+                </button>
+
+                <!-- Topic 6 -->
+                <button onclick="openArticle('field-service')" class="text-left bg-white p-6 rounded-xl border border-slate-200 hover:border-brand-forest card-hover flex items-center justify-between group">
+                    <div class="flex items-center gap-4">
+                        <div class="w-12 h-12 rounded-xl bg-emerald-50 text-brand-forest flex items-center justify-center shrink-0">
+                            <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="1.8" d="M17 20h5v-2a3 3 0 00-5.356-1.857M17 20H7m10 0v-2c0-.656-.126-1.283-.356-1.857M7 20H2v-2a3 3 0 015.356-1.857M7 20v-2c0-.656.126-1.283.356-1.857m0 0a5.002 5.002 0 019.288 0M15 7a3 3 0 11-6 0 3 3 0 016 0z"/></svg>
+                        </div>
+                        <div>
+                            <h3 class="font-bold text-brand-dark text-base group-hover:text-brand-forest transition-colors">People-Centric Culture</h3>
+                            <p class="text-[11px] uppercase tracking-wider text-slate-500 font-semibold mt-0.5">Read Article · Team Empowerment</p>
+                        </div>
+                    </div>
+                    <span class="text-slate-400 group-hover:text-brand-dark group-hover:translate-x-1 transition-all">→</span>
+                </button>
+            </div>
+        </div>
+    </section>
+
+    <!-- Featured Research Highlight: Profit Center vs Cost Center -->
+    <section id="insights" class="py-20 bg-white border-b border-slate-200">
+        <div class="max-w-7xl mx-auto px-6">
+            <div class="bg-brand-warm rounded-3xl p-8 md:p-12 border border-slate-200 grid lg:grid-cols-12 gap-10 items-center">
+                <div class="lg:col-span-7 space-y-4">
+                    <span class="inline-block text-xs font-bold uppercase tracking-widest bg-brand-dark text-white px-3 py-1 rounded">Featured Case Study</span>
+                    <h2 class="font-serif text-3xl sm:text-4xl font-bold text-brand-dark">Customer Service: A Profit Center, Not a Cost Center</h2>
+                    <p class="text-slate-700 leading-relaxed">
+                        By Vincent Amen & Scott Hornstein. Discover how Padgett-Thompson increased revenue by <strong>47%</strong> simply by repositioning their call center from order-taking to delivering outstanding customer care.
+                    </p>
+                    <div class="grid sm:grid-cols-3 gap-4 pt-2">
+                        <div class="bg-white p-4 rounded-xl border border-slate-200">
+                            <div class="text-2xl font-serif font-bold text-rose-700">78%</div>
+                            <p class="text-xs text-slate-600 mt-1">Frustrated by being kept on hold too long</p>
+                        </div>
+                        <div class="bg-white p-4 rounded-xl border border-slate-200">
+                            <div class="text-2xl font-serif font-bold text-rose-700">75%</div>
+                            <p class="text-xs text-slate-600 mt-1">Frustrated by repeating info to multiple reps</p>
+                        </div>
+                        <div class="bg-white p-4 rounded-xl border border-slate-200">
+                            <div class="text-2xl font-serif font-bold text-rose-700">69%</div>
+                            <p class="text-xs text-slate-600 mt-1">Frustrated by reps unable to solve problems</p>
+                        </div>
+                    </div>
+                    <div class="pt-3">
+                        <button onclick="openArticle('profit-center')" class="bg-brand-dark hover:bg-brand-forest text-white font-bold text-sm px-6 py-3 rounded-lg transition-all">
+                            Read Full Case Study →
+                        </button>
+                    </div>
+                </div>
+                <div class="lg:col-span-5">
+                    <img src="https://images.unsplash.com/photo-1552664730-d307ca884978?auto=format&fit=crop&w=900&q=80" alt="Customer Service Training Strategy" class="rounded-2xl shadow-lg w-full h-72 object-cover">
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Interactive Practice Hub -->
+    <section id="practice" class="py-24 bg-brand-cream border-b border-slate-200">
+        <div class="max-w-7xl mx-auto px-6">
+            <div class="text-center max-w-2xl mx-auto mb-12">
+                <span class="text-brand-forest font-bold text-xs uppercase tracking-[0.2em]">Practice Over Theory</span>
+                <h2 class="font-serif text-3xl sm:text-4xl font-bold text-brand-dark mt-2">Two Ways to Practice</h2>
+                <p class="text-slate-600 mt-3">Choose a mode below to experience how Valmius evaluates real-world customer interactions.</p>
+            </div>
+
+            <div class="flex justify-center mb-8">
+                <div class="inline-flex bg-white p-1.5 rounded-xl border border-slate-200 shadow-sm">
+                    <button id="btn-mode-write" onclick="switchMode('write')" class="px-6 py-2.5 rounded-lg text-sm font-bold bg-brand-dark text-white transition-all">
+                        Write your response
+                    </button>
+                    <button id="btn-mode-choose" onclick="switchMode('choose')" class="px-6 py-2.5 rounded-lg text-sm font-bold text-slate-600 hover:text-brand-dark transition-all">
+                        Choose & justify
+                    </button>
+                </div>
+            </div>
+
+            <div class="max-w-4xl mx-auto bg-white rounded-2xl shadow-xl border border-slate-200 overflow-hidden">
+                <div id="panel-write" class="p-6 sm:p-10">
+                    <div class="bg-slate-50 border border-slate-200 rounded-xl p-5 mb-6">
+                        <span class="text-xs font-bold uppercase tracking-wider text-rose-600">Customer Message · E-commerce</span>
+                        <p class="text-lg font-medium text-slate-900 mt-2">
+                            "My order still hasn't arrived and it was supposed to be a birthday gift for tomorrow. Can you check the status?"
+                        </p>
+                    </div>
+                    <textarea id="agent-reply" rows="3" placeholder="Write your response acknowledging the impact and taking ownership..." class="w-full rounded-xl border border-slate-300 p-4 text-sm focus:outline-none focus:ring-2 focus:ring-brand-forest"></textarea>
+                    <div class="flex items-center justify-between mt-4">
+                        <span class="text-xs text-slate-500">Evaluated on Compassion, Ownership, and Explaining the Why.</span>
+                        <button onclick="evaluateWrite()" class="bg-brand-dark hover:bg-brand-forest text-white font-bold text-sm px-6 py-2.5 rounded-lg transition-all">
+                            Evaluate Response
+                        </button>
+                    </div>
+                    <div id="feedback-write" class="hidden mt-6 pt-6 border-t border-slate-200 grid sm:grid-cols-3 gap-4">
+                        <div class="bg-emerald-50 border border-emerald-200 rounded-xl p-4">
+                            <span class="text-xs font-bold text-emerald-800 uppercase">Compassion</span>
+                            <div class="text-lg font-bold text-emerald-900 mt-1">Strong</div>
+                            <p class="text-xs text-emerald-700 mt-1">Tailored to the specific birthday situation.</p>
+                        </div>
+                        <div class="bg-sky-50 border border-sky-200 rounded-xl p-4">
+                            <span class="text-xs font-bold text-sky-800 uppercase">Ownership</span>
+                            <div class="text-lg font-bold text-sky-900 mt-1">Strong</div>
+                            <p class="text-xs text-sky-700 mt-1">Took immediate action to help move forward.</p>
+                        </div>
+                        <div class="bg-amber-50 border border-amber-200 rounded-xl p-4">
+                            <span class="text-xs font-bold text-amber-800 uppercase">Explaining the Why</span>
+                            <div class="text-lg font-bold text-amber-900 mt-1">Good</div>
+                            <p class="text-xs text-amber-700 mt-1">Share expected delivery timeline proactively.</p>
+                        </div>
+                    </div>
+                </div>
+
+                <div id="panel-choose" class="hidden p-6 sm:p-10">
+                    <div class="bg-slate-50 border border-slate-200 rounded-xl p-5 mb-6">
+                        <span class="text-xs font-bold uppercase tracking-wider text-rose-600">Customer Message · Billing</span>
+                        <p class="text-lg font-medium text-slate-900 mt-2">
+                            "I was charged twice for my subscription this month. Can you fix this immediately?"
+                        </p>
+                    </div>
+                    <div class="space-y-3">
+                        <button onclick="selectOption(1)" id="opt-1" class="w-full text-left p-4 rounded-xl border-2 border-slate-200 hover:border-brand-forest transition-all">
+                            <p class="text-sm font-medium text-slate-800">"I'm sorry for the inconvenience and double charge. I'll look into your billing history right away and help process a refund for the duplicate payment."</p>
+                        </button>
+                        <button onclick="selectOption(2)" id="opt-2" class="w-full text-left p-4 rounded-xl border-2 border-slate-200 hover:border-brand-forest transition-all">
+                            <p class="text-sm font-medium text-slate-800">"We don't handle refunds through this channel. Please check our help center and submit a billing ticket."</p>
+                        </button>
+                    </div>
+                    <div id="feedback-choose" class="hidden mt-6 p-5 rounded-xl bg-emerald-50 border border-emerald-200">
+                        <p class="text-sm font-bold text-emerald-900" id="choose-verdict"></p>
+                        <p class="text-xs text-emerald-800 mt-1" id="choose-detail"></p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- About Page: The Valmius Difference (Carew Difference Layout with Irina) -->
+    <section id="about" class="py-24 bg-white">
+        <div class="max-w-6xl mx-auto px-6">
+            <div class="grid md:grid-cols-12 gap-12 items-center">
+                <div class="md:col-span-5">
+                    <div class="relative rounded-2xl overflow-hidden shadow-2xl border border-slate-200">
+                        <img src="irina.jpg" onerror="this.src='https://images.unsplash.com/photo-1580489944761-15a19d654956?auto=format&fit=crop&w=800&q=80'" alt="Irina - Founder & CEO of Valmius" class="w-full h-[460px] object-cover object-top">
+                    </div>
+                </div>
+                <div class="md:col-span-7 space-y-6">
+                    <h2 class="font-serif text-3xl sm:text-4xl font-bold text-brand-dark">The Valmius Difference</h2>
+                    <p class="text-slate-600 leading-relaxed">
+                        Valmius started with <strong>CS Without Fluff</strong>, a practical customer service workshop created in Estonia to bridge the gap between knowing customer service principles and applying them in real conversations. Based on hands-on experience in customer service and quality coaching, we focus on the observable habits that actually change difficult customer outcomes.
+                    </p>
+                    <blockquote class="border-l-4 border-brand-accent pl-5 italic text-slate-700 leading-relaxed">
+                        "Customer service skills cannot be developed through theory alone. Agents need safe opportunities to practice realistic situations, make decisions, and understand what works and what could be improved. Rather than simply telling agents to be empathetic, proactive, or clear, Valmius helps them understand what these skills look like in practice."
+                    </blockquote>
+                    <div>
+                        <p class="font-serif font-bold text-lg text-brand-dark">— Irina</p>
+                        <p class="text-sm font-medium text-brand-forest">Founder & CEO, Valmius · Estonia</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section: Keep the Customers You've Already Won (ASLAN Style) -->
+    <section id="contact" class="bg-brand-charcoal text-white py-20 lg:py-24">
+        <div class="max-w-7xl mx-auto px-6 grid lg:grid-cols-12 gap-12 items-center">
+            <!-- Left Side: Copy & Irina Video Card -->
+            <div class="lg:col-span-6 space-y-6">
+                <h2 class="font-serif text-3xl sm:text-5xl font-bold leading-tight">
+                    Keep the Customers You've Already Won
+                </h2>
+                <p class="text-slate-300 text-base leading-relaxed max-w-xl">
+                    Every hard conversation is a customer deciding whether to stay. Valmius equips your support reps with the mindset and practical scenarios to lead those moments with confidence—so difficult calls end with a customer who trusts you more.
+                </p>
+                <p class="text-sm text-slate-400">
+                    Tell us about the conversations your service team finds hardest, and we will reach out within one business day.
+                </p>
+
+                <!-- Video Preview Card with Irina's Photo -->
+                <button onclick="openVideoModal()" class="relative group w-full max-w-md rounded-2xl overflow-hidden shadow-2xl border border-white/15 block text-left">
+                    <img src="irina.jpg" onerror="this.src='https://images.unsplash.com/photo-1580489944761-15a19d654956?auto=format&fit=crop&w=800&q=80'" alt="Message from Irina" class="w-full h-56 object-cover object-top brightness-75 group-hover:brightness-90 transition-all duration-300">
+                    <div class="absolute inset-0 flex items-center justify-center">
+                        <div class="w-16 h-16 rounded-full bg-white/90 text-brand-dark flex items-center justify-center shadow-xl group-hover:scale-110 transition-transform">
+                            <svg class="w-7 h-7 ml-1" fill="currentColor" viewBox="0 0 24 24"><path d="M8 5v14l11-7z"/></svg>
+                        </div>
+                    </div>
+                    <div class="absolute bottom-3 left-3 bg-rose-600 text-white text-xs font-bold px-3 py-1 rounded shadow">
+                        Irina on Practical CS Training (0:10)
+                    </div>
+                </button>
+            </div>
+
+            <!-- Right Side: White Let's Talk Form Card -->
+            <div class="lg:col-span-6">
+                <div class="bg-white text-slate-900 rounded-2xl p-8 sm:p-10 shadow-2xl">
+                    <h3 class="font-serif text-3xl font-bold text-brand-dark mb-6">Let's Talk</h3>
+                    <form onsubmit="event.preventDefault(); alert('Thank you! Irina and the Valmius team will contact you within one business day.');" class="space-y-4">
+                        <div class="grid sm:grid-cols-2 gap-4">
+                            <div>
+                                <label class="block text-xs font-semibold text-slate-700 mb-1">First name*</label>
+                                <input type="text" required placeholder="First name" class="w-full px-4 py-2.5 rounded-lg border border-slate-300 text-sm focus:outline-none focus:border-brand-forest">
+                            </div>
+                            <div>
+                                <label class="block text-xs font-semibold text-slate-700 mb-1">Last name*</label>
+                                <input type="text" required placeholder="Last name" class="w-full px-4 py-2.5 rounded-lg border border-slate-300 text-sm focus:outline-none focus:border-brand-forest">
+                            </div>
+                        </div>
+                        <div class="grid sm:grid-cols-2 gap-4">
+                            <div>
+                                <label class="block text-xs font-semibold text-slate-700 mb-1">Business Email*</label>
+                                <input type="email" required placeholder="name@company.com" class="w-full px-4 py-2.5 rounded-lg border border-slate-300 text-sm focus:outline-none focus:border-brand-forest">
+                            </div>
+                            <div>
+                                <label class="block text-xs font-semibold text-slate-700 mb-1">Company name*</label>
+                                <input type="text" required placeholder="Company name" class="w-full px-4 py-2.5 rounded-lg border border-slate-300 text-sm focus:outline-none focus:border-brand-forest">
+                            </div>
+                        </div>
+                        <div class="grid sm:grid-cols-2 gap-4">
+                            <div>
+                                <label class="block text-xs font-semibold text-slate-700 mb-1">Phone number</label>
+                                <input type="tel" placeholder="+372 ..." class="w-full px-4 py-2.5 rounded-lg border border-slate-300 text-sm focus:outline-none focus:border-brand-forest">
+                            </div>
+                            <div>
+                                <label class="block text-xs font-semibold text-slate-700 mb-1">Team Size</label>
+                                <select class="w-full px-4 py-2.5 rounded-lg border border-slate-300 text-sm focus:outline-none focus:border-brand-forest bg-white">
+                                    <option>5 - 15 Agents</option>
+                                    <option>16 - 50 Agents</option>
+                                    <option>50+ Agents</option>
+                                </select>
+                            </div>
+                        </div>
+                        <div>
+                            <label class="block text-xs font-semibold text-slate-700 mb-1">How can we help you?</label>
+                            <textarea rows="3" placeholder="Tell us about your team's hardest customer conversations..." class="w-full px-4 py-2.5 rounded-lg border border-slate-300 text-sm focus:outline-none focus:border-brand-forest"></textarea>
+                        </div>
+                        <button type="submit" class="bg-brand-dark hover:bg-brand-forest text-white font-bold text-sm uppercase tracking-wider px-8 py-3.5 rounded-lg transition-all w-full sm:w-auto">
+                            Continue
+                        </button>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <footer class="bg-brand-dark text-slate-400 py-8 border-t border-white/10">
+        <div class="max-w-7xl mx-auto px-6 flex flex-col sm:flex-row justify-between items-center text-xs">
+            <p>© 2026 Valmius · Tallinn, Estonia. Built for practical customer service excellence.</p>
+            <p class="mt-2 sm:mt-0">Practice over theory.</p>
+        </div>
+    </footer>
+
+    <!-- Article Reader Modal -->
+    <div id="article-modal" class="fixed inset-0 z-50 hidden bg-black/70 backdrop-blur-sm flex items-center justify-center p-4">
+        <div class="bg-white rounded-2xl max-w-3xl w-full max-h-[85vh] overflow-y-auto shadow-2xl">
+            <div class="sticky top-0 bg-white border-b border-slate-200 px-6 py-4 flex items-center justify-between">
+                <span class="text-xs font-bold uppercase tracking-widest text-brand-forest" id="modal-tag">Research & Insights</span>
+                <button onclick="closeArticle()" class="text-slate-500 hover:text-slate-900 font-bold text-xl leading-none">×</button>
+            </div>
+            <div class="p-6 sm:p-10 space-y-5 text-slate-700 leading-relaxed" id="modal-body">
+                <!-- Populated by JS -->
+            </div>
+        </div>
+    </div>
+
+    <!-- Video Intro Modal -->
+    <div id="video-modal" class="fixed inset-0 z-50 hidden bg-black/80 backdrop-blur-sm flex items-center justify-center p-4">
+        <div class="bg-brand-charcoal rounded-2xl max-w-2xl w-full overflow-hidden border border-white/20 shadow-2xl">
+            <div class="px-6 py-4 border-b border-white/10 flex justify-between items-center text-white">
+                <span class="font-bold text-sm">Irina — Founder & CEO, Valmius</span>
+                <button onclick="closeVideoModal()" class="text-slate-400 hover:text-white text-2xl leading-none">×</button>
+            </div>
+            <div class="p-6 text-center text-slate-300 space-y-4">
+                <img src="irina.jpg" onerror="this.src='https://images.unsplash.com/photo-1580489944761-15a19d654956?auto=format&fit=crop&w=800&q=80'" class="w-40 h-40 rounded-full object-cover object-top mx-auto border-4 border-brand-accent">
+                <p class="text-base italic text-white">
+                    "In customer service, theory alone doesn't save an angry customer. At Valmius, we help your team practice the exact hard conversations they face every day—so they build real confidence, compassion, and ownership."
+                </p>
+                <p class="text-xs text-slate-400">To embed Irina's 10-second MP4 video here, replace this block with an HTML5 <code><video controls src="irina-intro.mp4"></code> tag.</p>
+            </div>
+        </div>
+    </div>
+
+    <script>
+        const articles = {
+            'profit-center': {
+                tag: 'Case Study · Vincent Amen & Scott Hornstein',
+                html: `
+                    <h2 class="font-serif text-3xl font-bold text-brand-dark">Customer Service: A Profit Center, Not a Cost Center</h2>
+                    <p>This case study explores how <strong>Padgett-Thompson</strong>, a seminar company established in 1977 with a database of 6.2 million customers and prospects, increased revenue by <strong>47%</strong> by refocusing the call center on outstanding customer care.</p>
+                    <p>Historically, the call center was viewed purely as an order-taking cost to be minimized. By repositioning representatives from "CSRs" to <strong>"Learning Consultants"</strong> and focusing on customer satisfaction and lifetime value, superior customer care directly drove near-term sales and long-term profitability.</p>
+                    <h3 class="font-serif text-xl font-bold text-brand-dark pt-2">Why Customers Switch (Accenture Study)</h3>
+                    <ul class="list-disc pl-5 space-y-1">
+                        <li><strong>61%</strong> — Poor service or product quality</li>
+                        <li><strong>46%</strong> — To get lower prices</li>
+                        <li><strong>39%</strong> — Service reps lack of knowledge about products/services</li>
+                        <li><strong>22%</strong> — Lack of customized solutions</li>
+                    </ul>
+                    <h3 class="font-serif text-xl font-bold text-brand-dark pt-2">Most Frustrating Aspects of Customer Service</h3>
+                    <ul class="list-disc pl-5 space-y-1">
+                        <li><strong>78%</strong> — Being kept on hold too long</li>
+                        <li><strong>75%</strong> — Needing to repeat information to multiple CSRs</li>
+                        <li><strong>69%</strong> — Inability of the CSR to solve problems</li>
+                        <li><strong>43%</strong> — "Not personable" and "lack of personalized solutions"</li>
+                    </ul>
+                    <p class="pt-2">Instead of cutting training budgets, ongoing, practical training becomes the catalyst for turning service interactions into a strategic profit engine.</p>
+                `
+            },
+            'loyalty': {
+                tag: 'Customer Success & Retention',
+                html: `
+                    <h2 class="font-serif text-3xl font-bold text-brand-dark">Customer Loyalty Training</h2>
+                    <p>Earning loyalty has never been harder. Too often companies assume that the only way to drive customer commitment is through discounts. When loyalty is built right, customers are willing to stay longer and pay more.</p>
+                    <p>Valmius provides a framework for customer connection that goes beyond price or convenience—activating loyalty through the experience you create, the clarity you provide, and the trust you earn during difficult moments.</p>
+                `
+            },
+            'cx-strategy': {
+                tag: 'CX Strategy & Journey Design',
+                html: `
+                    <h2 class="font-serif text-3xl font-bold text-brand-dark">Customer Experience & The Lifecycle View</h2>
+                    <p>According to a Salesforce.com study, more than <strong>75% of consumers</strong> and <strong>85% of B2B buyers</strong> rank their experience with a business as equal in importance to the product or service itself.</p>
+                    <p>Viewing the customer as a lifecycle—rather than a single transaction—transforms every support ticket into an opportunity to strengthen brand trust.</p>
+                `
+            },
+            'helpdesk': {
+                tag: 'Help Desk Operations',
+                html: `
+                    <h2 class="font-serif text-3xl font-bold text-brand-dark">Beyond Speed & Scripts</h2>
+                    <p>While fast resolution matters, efficiency alone does not create loyal customers. Teams must pair strong operational SLAs with observable human habits: Compassion, Ownership, and Explaining the Why.</p>
+                `
+            },
+            'complaints': {
+                tag: 'Customer Complaint Handling',
+                html: `
+                    <h2 class="font-serif text-3xl font-bold text-brand-dark">Handling Angry & High-Stakes Conversations</h2>
+                    <p>When a customer is upset, generic empathy templates backfire. Our scenario training teaches agents to acknowledge the specific impact, take immediate ownership, and clearly explain the reasoning behind policies.</p>
+                `
+            },
+            'field-service': {
+                tag: 'People-Centric Culture',
+                html: `
+                    <h2 class="font-serif text-3xl font-bold text-brand-dark">People-Centricity Over Generic Scripts</h2>
+                    <p>Both team members and customers are critical to a culture of service. Empowering support reps with realistic practice ensures they feel confident, engaged, and prepared before handling real escalations.</p>
+                `
+            }
+        };
+
+        function openArticle(key) {
+            const art = articles[key];
+            if (!art) return;
+            document.getElementById('modal-tag').innerText = art.tag;
+            document.getElementById('modal-body').innerHTML = art.html;
+            document.getElementById('article-modal').classList.remove('hidden');
+        }
+        function closeArticle() {
+            document.getElementById('article-modal').classList.add('hidden');
+        }
+        function openVideoModal() {
+            document.getElementById('video-modal').classList.remove('hidden');
+        }
+        function closeVideoModal() {
+            document.getElementById('video-modal').classList.add('hidden');
+        }
+
+        function switchMode(mode) {
+            const pWrite = document.getElementById('panel-write');
+            const pChoose = document.getElementById('panel-choose');
+            const bWrite = document.getElementById('btn-mode-write');
+            const bChoose = document.getElementById('btn-mode-choose');
+            if (mode === 'write') {
+                pWrite.classList.remove('hidden');
+                pChoose.classList.add('hidden');
+                bWrite.className = "px-6 py-2.5 rounded-lg text-sm font-bold bg-brand-dark text-white transition-all";
+                bChoose.className = "px-6 py-2.5 rounded-lg text-sm font-bold text-slate-600 hover:text-brand-dark transition-all";
+            } else {
+                pWrite.classList.add('hidden');
+                pChoose.classList.remove('hidden');
+                bChoose.className = "px-6 py-2.5 rounded-lg text-sm font-bold bg-brand-dark text-white transition-all";
+                bWrite.className = "px-6 py-2.5 rounded-lg text-sm font-bold text-slate-600 hover:text-brand-dark transition-all";
+            }
+        }
+        function evaluateWrite() {
+            const text = document.getElementById('agent-reply').value.trim();
+            if (text.length < 10) return alert("Please type a short response first.");
+            document.getElementById('feedback-write').classList.remove('hidden');
+        }
+        function selectOption(num) {
+            const fb = document.getElementById('feedback-choose');
+            fb.classList.remove('hidden');
+            document.getElementById('opt-1').className = "w-full text-left p-4 rounded-xl border-2 transition-all " + (num === 1 ? "border-emerald-600 bg-emerald-50/40" : "border-slate-200");
+            document.getElementById('opt-2').className = "w-full text-left p-4 rounded-xl border-2 transition-all " + (num === 2 ? "border-rose-500 bg-rose-50/40" : "border-slate-200");
+            if (num === 1) {
+                fb.className = "mt-6 p-5 rounded-xl bg-emerald-50 border border-emerald-200";
+                document.getElementById('choose-verdict').innerText = "Strong Choice — Compassion: Strong | Ownership: Strong";
+                document.getElementById('choose-detail').innerText = "Acknowledges the issue and takes direct ownership instead of deflecting the customer.";
+            } else {
+                fb.className = "mt-6 p-5 rounded-xl bg-rose-50 border border-rose-200";
+                document.getElementById('choose-verdict').innerText = "Needs Improvement — Low Ownership";
+                document.getElementById('choose-detail').innerText = "Deflecting an upset customer to a help center erodes trust. Take ownership first.";
+            }
+        }
+    </script>
+</body>
+</html>
