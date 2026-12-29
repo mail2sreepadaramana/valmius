@@ -407,25 +407,72 @@
     </section>
 
     <!-- Contact Section: Keep the Customers You've Already Won (ASLAN Style) -->
-    <section id="contact" class="bg-brand-charcoal text-white py-20 lg:py-24">
-        <div class="max-w-7xl mx-auto px-6 grid lg:grid-cols-12 gap-12 items-center">
-            <!-- Left Side: Copy & Irina Video Card -->
-            <div class="lg:col-span-6 space-y-6">
-                <h2 class="font-serif text-3xl sm:text-5xl font-bold leading-tight">
-                    Keep the Customers You've Already Won
-                </h2>
-                <p class="text-slate-300 text-base leading-relaxed max-w-xl">
-                    Every hard conversation is a customer deciding whether to stay. Valmius equips your support reps with the mindset and practical scenarios to lead those moments with confidence—so difficult calls end with a customer who trusts you more.
-                </p>
-                <p class="text-sm text-slate-400">
-                    Tell us about the conversations your service team finds hardest, and we will reach out within one business day.
-                </p>
+    <!-- Keep the Customers + Video + Let's Talk Side-by-Side Section -->
+<section id="contact" style="padding: 80px 20px; background: #141715; color: #ffffff;">
+  <div style="max-width: 1140px; margin: 0 auto; display: grid; grid-template-columns: repeat(auto-fit, minmax(340px, 1fr)); gap: 48px; align-items: start;">
+    
+    <!-- Left Column: Text + Video -->
+    <div>
+      <h2 style="font-family: Georgia, serif; font-size: 42px; line-height: 1.15; margin: 0 0 20px; color: #ffffff;">Keep the Customers<br>You've Already Won</h2>
+      <p style="color: #d1d5db; font-size: 16px; line-height: 1.6; margin: 0 0 16px;">Every hard conversation is a customer deciding whether to stay. Valmius equips your support reps with the mindset and practical scenarios to lead those moments with confidence—so difficult calls end with a customer who trusts you more.</p>
+      <p style="color: #9ca3af; font-size: 14px; line-height: 1.5; margin: 0 0 28px;">Tell us about the conversations your service team finds hardest, and we will reach out within one business day.</p>
+      
+      <div style="border-radius: 12px; overflow: hidden; box-shadow: 0 16px 40px rgba(0,0,0,0.45); background: #000;">
+        <video controls playsinline preload="metadata" poster="irina.jpg" style="width: 100%; max-height: 360px; object-fit: cover; display: block;">
+          <source src="irina-video.mp4" type="video/mp4">
+          Your browser does not support the video tag.
+        </video>
+      </div>
+    </div>
 
-                <!-- Video Preview Card with Irina's Photo -->
-               <video controls poster="irina.jpg" style="width: 100%; border-radius: 12px; display: block; box-shadow: 0 12px 32px rgba(0,0,0,0.4);">
-  <source src="irina-video.mp4" type="video/mp4">
-  Your browser does not support the video tag.
-</video>
+    <!-- Right Column: Let's Talk Form -->
+    <div style="background: #ffffff; color: #111827; padding: 36px; border-radius: 16px; box-shadow: 0 20px 50px rgba(0,0,0,0.3);">
+      <h3 style="font-family: Georgia, serif; font-size: 28px; color: #0b2b1d; margin: 0 0 24px;">Let's Talk</h3>
+      <form onsubmit="event.preventDefault(); alert('Thank you! Irina and the Valmius team will reach out within one business day.');">
+        <div style="display: grid; grid-template-columns: 1fr 1fr; gap: 14px; margin-bottom: 14px;">
+          <div>
+            <label style="display: block; font-size: 12px; font-weight: 600; color: #374151; margin-bottom: 6px;">First name*</label>
+            <input type="text" required placeholder="First name" style="width: 100%; padding: 10px 12px; border: 1px solid #d1d5db; border-radius: 8px; box-sizing: border-box;">
+          </div>
+          <div>
+            <label style="display: block; font-size: 12px; font-weight: 600; color: #374151; margin-bottom: 6px;">Last name*</label>
+            <input type="text" required placeholder="Last name" style="width: 100%; padding: 10px 12px; border: 1px solid #d1d5db; border-radius: 8px; box-sizing: border-box;">
+          </div>
+        </div>
+        <div style="display: grid; grid-template-columns: 1fr 1fr; gap: 14px; margin-bottom: 14px;">
+          <div>
+            <label style="display: block; font-size: 12px; font-weight: 600; color: #374151; margin-bottom: 6px;">Business Email*</label>
+            <input type="email" required placeholder="name@company.com" style="width: 100%; padding: 10px 12px; border: 1px solid #d1d5db; border-radius: 8px; box-sizing: border-box;">
+          </div>
+          <div>
+            <label style="display: block; font-size: 12px; font-weight: 600; color: #374151; margin-bottom: 6px;">Company name*</label>
+            <input type="text" required placeholder="Company name" style="width: 100%; padding: 10px 12px; border: 1px solid #d1d5db; border-radius: 8px; box-sizing: border-box;">
+          </div>
+        </div>
+        <div style="display: grid; grid-template-columns: 1fr 1fr; gap: 14px; margin-bottom: 14px;">
+          <div>
+            <label style="display: block; font-size: 12px; font-weight: 600; color: #374151; margin-bottom: 6px;">Phone number</label>
+            <input type="tel" placeholder="+372 ..." style="width: 100%; padding: 10px 12px; border: 1px solid #d1d5db; border-radius: 8px; box-sizing: border-box;">
+          </div>
+          <div>
+            <label style="display: block; font-size: 12px; font-weight: 600; color: #374151; margin-bottom: 6px;">Team Size</label>
+            <select style="width: 100%; padding: 10px 12px; border: 1px solid #d1d5db; border-radius: 8px; box-sizing: border-box; background: #fff;">
+              <option>5 - 15 Agents</option>
+              <option>16 - 50 Agents</option>
+              <option>50+ Agents</option>
+            </select>
+          </div>
+        </div>
+        <div style="margin-bottom: 20px;">
+          <label style="display: block; font-size: 12px; font-weight: 600; color: #374151; margin-bottom: 6px;">How can we help you?</label>
+          <textarea rows="3" placeholder="Tell us about your team's hardest customer conversations..." style="width: 100%; padding: 10px 12px; border: 1px solid #d1d5db; border-radius: 8px; box-sizing: border-box; resize: vertical;"></textarea>
+        </div>
+        <button type="submit" style="background: #0b2b1d; color: #ffffff; border: none; padding: 12px 28px; border-radius: 8px; font-weight: 700; font-size: 13px; letter-spacing: 0.8px; cursor: pointer;">CONTINUE</button>
+      </form>
+    </div>
+
+  </div>
+</section>
 
             <!-- Right Side: White Let's Talk Form Card -->
             <div class="lg:col-span-6">
