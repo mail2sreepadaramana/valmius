@@ -292,51 +292,46 @@
 
     <!-- Interactive Practice Hub -->
    <!-- Upgraded Interactive Practice Hub -->
-<section id="practice-hub" style="padding: 80px 20px; background: #f8faf8; text-align: center;">
-  <div style="max-width: 960px; margin: 0 auto;">
-    <span style="font-size: 12px; font-weight: 700; letter-spacing: 1.5px; color: #1a4d34; text-transform: uppercase;">Practice Over Theory</span>
-    <h2 style="font-family: Georgia, serif; font-size: 38px; color: #0b2b1d; margin: 12px 0;">Two Ways to Practice</h2>
-    <p style="color: #4b5563; max-width: 580px; margin: 0 auto 30px;">Pick a real-world scenario below and see how Valmius evaluates responses on Compassion, Ownership, and Clarity.</p>
-
-    <!-- Scenario Tabs -->
-    <div style="display: flex; justify-content: center; gap: 10px; flex-wrap: wrap; margin-bottom: 24px;">
-      <button onclick="setScenario(0)" id="tab-0" style="padding: 10px 18px; border-radius: 999px; border: 1px solid #0b2b1d; background: #0b2b1d; color: #fff; font-weight: 600; cursor: pointer;">E-Commerce · Late Gift</button>
-      <button onclick="setScenario(1)" id="tab-1" style="padding: 10px 18px; border-radius: 999px; border: 1px solid #d1d5db; background: #fff; color: #374151; font-weight: 600; cursor: pointer;">SaaS · Billing Dispute</button>
-      <button onclick="setScenario(2)" id="tab-2" style="padding: 10px 18px; border-radius: 999px; border: 1px solid #d1d5db; background: #fff; color: #374151; font-weight: 600; cursor: pointer;">B2B · Angry Escalation</button>
-    </div>
-
-    <!-- Main Card -->
-    <div style="background: #fff; border-radius: 16px; box-shadow: 0 12px 32px rgba(11,43,29,0.08); padding: 32px; text-align: left; border: 1px solid #e5e7eb;">
-      <div style="background: #f3f6f4; border-left: 4px solid #65a30d; border-radius: 8px; padding: 18px 20px; margin-bottom: 20px;">
-        <div id="sc-label" style="font-size: 11px; font-weight: 700; color: #be123c; text-transform: uppercase; letter-spacing: 0.8px; margin-bottom: 6px;">Customer Message · E-Commerce</div>
-        <div id="sc-text" style="font-size: 17px; color: #111827; font-weight: 500;">"My order still hasn't arrived and it was supposed to be a birthday gift for tomorrow. Can you check the status?"</div>
+<section id="trust-and-skills" style="padding: 56px 20px; background: #f8fafc; border-top: 1px solid #e2e8f0; border-bottom: 1px solid #e2e8f0; font-family: system-ui, sans-serif;">
+  <div style="max-width: 1000px; margin: 0 auto;">
+    <div style="display: flex; flex-wrap: wrap; align-items: center; justify-content: center; gap: 36px; background: #ffffff; border: 1px solid #e2e8f0; border-radius: 16px; padding: 32px; margin-bottom: 48px; box-shadow: 0 4px 12px rgba(15,23,42,0.04);">
+      <div style="flex: 0 0 auto;">
+        <img src="irinaa.jpg" alt="Irina Vakhtangishvili, Founder of Valmius" style="width: 156px; height: 156px; object-fit: cover; object-position: top; border-radius: 16px; border: 3px solid #f59e0b; box-shadow: 0 8px 20px rgba(245,158,11,0.18); display: block;" />
       </div>
-
-      <textarea id="agent-reply" rows="4" placeholder="Write your response acknowledging the impact and taking ownership..." style="width: 100%; padding: 14px; border-radius: 10px; border: 1px solid #d1d5db; font-size: 15px; box-sizing: border-box; resize: vertical; outline: none;"></textarea>
-
-      <div style="display: flex; justify-content: space-between; align-items: center; margin-top: 16px; flex-wrap: wrap; gap: 12px;">
-        <span style="font-size: 13px; color: #6b7280;">Evaluated on <strong>Compassion</strong>, <strong>Ownership</strong>, and <strong>Explaining the Why</strong>.</span>
-        <button onclick="evaluatePractice()" style="background: #0b2b1d; color: #fff; border: none; padding: 12px 24px; border-radius: 8px; font-weight: 600; cursor: pointer;">Evaluate Response →</button>
-      </div>
-
-      <!-- Instant Feedback Box -->
-      <div id="feedback-box" style="display: none; margin-top: 24px; padding-top: 24px; border-top: 1px solid #e5e7eb;">
-        <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(180px, 1fr)); gap: 16px; margin-bottom: 16px;">
-          <div style="background: #f9fafb; padding: 14px; border-radius: 10px;">
-            <div style="display:flex; justify-content:space-between; font-size:13px; font-weight:600; color:#111827;"><span>Compassion</span><span id="sc-comp">90%</span></div>
-            <div style="height:6px; background:#e5e7eb; border-radius:4px; margin-top:8px;"><div id="bar-comp" style="height:100%; width:90%; background:#65a30d; border-radius:4px;"></div></div>
+      <div style="flex: 1 1 320px; text-align: left;">
+        <p style="font-size: 11px; font-weight: 700; letter-spacing: 0.1em; text-transform: uppercase; color: #b45309; margin: 0 0 8px;">Recognized & Validated By</p>
+        <blockquote style="font-size: 18px; font-weight: 600; color: #0f172a; line-height: 1.45; margin: 0 0 12px;">“Human connection is the thing to protect, not the thing to cut.”</blockquote>
+        <p style="font-size: 13px; color: #64748b; margin: 0 0 18px;">— <strong style="color: #0f172a;">Irina Vakhtangishvili</strong>, Founder of Valmius · Tallinn, Estonia</p>
+        <div style="display: flex; flex-wrap: wrap; gap: 12px;">
+          <div style="display: inline-flex; align-items: center; gap: 10px; background: linear-gradient(135deg, #fffbeb 0%, #fef3c7 100%); border: 1px solid #f59e0b; padding: 8px 16px; border-radius: 999px;">
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="#f59e0b" stroke="#b45309" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M6 9H4.5a2.5 2.5 0 0 1 0-5H6"/><path d="M18 9h1.5a2.5 2.5 0 0 0 0-5H18"/><path d="M4 22h16"/><path d="M10 14.66V17c0 .55-.47.98-.97 1.21C7.85 18.75 7 20.24 7 22"/><path d="M14 14.66V17c0 .55.47.98.97 1.21C16.15 18.75 17 20.24 17 22"/><path d="M18 2H6v7a6 6 0 0 0 12 0V2Z"/></svg>
+            <span style="font-size: 13px; font-weight: 700; color: #78350f;">Built in Baltics Hackathon</span>
+            <span style="font-size: 12px; font-weight: 600; color: #92400e; border-left: 1px solid #f59e0b; padding-left: 10px;">Top 5 Finalist</span>
           </div>
-          <div style="background: #f9fafb; padding: 14px; border-radius: 10px;">
-            <div style="display:flex; justify-content:space-between; font-size:13px; font-weight:600; color:#111827;"><span>Ownership</span><span id="sc-own">85%</span></div>
-            <div style="height:6px; background:#e5e7eb; border-radius:4px; margin-top:8px;"><div id="bar-own" style="height:100%; width:85%; background:#0b2b1d; border-radius:4px;"></div></div>
-          </div>
-          <div style="background: #f9fafb; padding: 14px; border-radius: 10px;">
-            <div style="display:flex; justify-content:space-between; font-size:13px; font-weight:600; color:#111827;"><span>Clarity & Next Step</span><span id="sc-clar">88%</span></div>
-            <div style="height:6px; background:#e5e7eb; border-radius:4px; margin-top:8px;"><div id="bar-clar" style="height:100%; width:88%; background:#16a34a; border-radius:4px;"></div></div>
+          <div style="display: inline-flex; align-items: center; gap: 10px; background: linear-gradient(135deg, #fffbeb 0%, #fef3c7 100%); border: 1px solid #f59e0b; padding: 8px 16px; border-radius: 999px;">
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="#f59e0b" stroke="#b45309" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/><path d="m9 12 2 2 4-4" stroke="#78350f" fill="none" stroke-width="2"/></svg>
+            <span style="font-size: 13px; font-weight: 700; color: #78350f;">TooEarly Ventures</span>
+            <span style="font-size: 12px; font-weight: 600; color: #92400e; border-left: 1px solid #f59e0b; padding-left: 10px;">Programme Participant</span>
           </div>
         </div>
-        <div id="coaching-tip" style="background: #ecfdf5; color: #065f46; padding: 14px 16px; border-radius: 8px; font-size: 14px;">
-          <strong>Valmius Coaching Tip:</strong> Great empathy! Next time, state the exact time window when you will follow up with the courier update so the customer feels in control.
+      </div>
+    </div>
+
+    <div style="text-align: center;">
+      <h2 style="font-size: 28px; font-weight: 700; color: #0f172a; margin-bottom: 10px;">Three Skills We Build</h2>
+      <p style="font-size: 15px; color: #475569; max-width: 600px; margin: 0 auto 30px;">CS Without Fluff focuses on practical habits your team can use on their very next call.</p>
+      <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(260px, 1fr)); gap: 20px; text-align: left;">
+        <div style="background: #ffffff; border: 1px solid #e2e8f0; border-radius: 12px; padding: 24px;">
+          <h3 style="font-size: 18px; font-weight: 700; color: #0f172a; margin: 0 0 8px;">01. Compassion</h3>
+          <p style="font-size: 14px; color: #475569; line-height: 1.5; margin: 0;">Understanding the person behind the problem, not just closing a ticket with scripted apologies.</p>
+        </div>
+        <div style="background: #ffffff; border: 1px solid #e2e8f0; border-radius: 12px; padding: 24px;">
+          <h3 style="font-size: 18px; font-weight: 700; color: #0f172a; margin: 0 0 8px;">02. Ownership</h3>
+          <p style="font-size: 14px; color: #475569; line-height: 1.5; margin: 0;">Taking responsibility for moving the conversation forward instead of hiding behind rigid processes.</p>
+        </div>
+        <div style="background: #ffffff; border: 1px solid #e2e8f0; border-radius: 12px; padding: 24px;">
+          <h3 style="font-size: 18px; font-weight: 700; color: #0f172a; margin: 0 0 8px;">03. Explaining the Why</h3>
+          <p style="font-size: 14px; color: #475569; line-height: 1.5; margin: 0;">Helping customers clearly understand the reasoning behind a decision, delay, or company policy.</p>
         </div>
       </div>
     </div>
@@ -472,46 +467,51 @@
   </div>
 </section>
 
-    <section id="trust-and-skills" style="padding: 56px 20px; background: #f8fafc; border-top: 1px solid #e2e8f0; border-bottom: 1px solid #e2e8f0; font-family: system-ui, sans-serif;">
-  <div style="max-width: 1000px; margin: 0 auto;">
-    <div style="display: flex; flex-wrap: wrap; align-items: center; justify-content: center; gap: 36px; background: #ffffff; border: 1px solid #e2e8f0; border-radius: 16px; padding: 32px; margin-bottom: 48px; box-shadow: 0 4px 12px rgba(15,23,42,0.04);">
-      <div style="flex: 0 0 auto;">
-        <img src="irinaa.jpg" alt="Irina Vakhtangishvili, Founder of Valmius" style="width: 156px; height: 156px; object-fit: cover; object-position: top; border-radius: 16px; border: 3px solid #f59e0b; box-shadow: 0 8px 20px rgba(245,158,11,0.18); display: block;" />
-      </div>
-      <div style="flex: 1 1 320px; text-align: left;">
-        <p style="font-size: 11px; font-weight: 700; letter-spacing: 0.1em; text-transform: uppercase; color: #b45309; margin: 0 0 8px;">Recognized & Validated By</p>
-        <blockquote style="font-size: 18px; font-weight: 600; color: #0f172a; line-height: 1.45; margin: 0 0 12px;">“Human connection is the thing to protect, not the thing to cut.”</blockquote>
-        <p style="font-size: 13px; color: #64748b; margin: 0 0 18px;">— <strong style="color: #0f172a;">Irina Vakhtangishvili</strong>, Founder of Valmius · Tallinn, Estonia</p>
-        <div style="display: flex; flex-wrap: wrap; gap: 12px;">
-          <div style="display: inline-flex; align-items: center; gap: 10px; background: linear-gradient(135deg, #fffbeb 0%, #fef3c7 100%); border: 1px solid #f59e0b; padding: 8px 16px; border-radius: 999px;">
-            <svg width="20" height="20" viewBox="0 0 24 24" fill="#f59e0b" stroke="#b45309" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M6 9H4.5a2.5 2.5 0 0 1 0-5H6"/><path d="M18 9h1.5a2.5 2.5 0 0 0 0-5H18"/><path d="M4 22h16"/><path d="M10 14.66V17c0 .55-.47.98-.97 1.21C7.85 18.75 7 20.24 7 22"/><path d="M14 14.66V17c0 .55.47.98.97 1.21C16.15 18.75 17 20.24 17 22"/><path d="M18 2H6v7a6 6 0 0 0 12 0V2Z"/></svg>
-            <span style="font-size: 13px; font-weight: 700; color: #78350f;">Built in Baltics Hackathon</span>
-            <span style="font-size: 12px; font-weight: 600; color: #92400e; border-left: 1px solid #f59e0b; padding-left: 10px;">Top 5 Finalist</span>
-          </div>
-          <div style="display: inline-flex; align-items: center; gap: 10px; background: linear-gradient(135deg, #fffbeb 0%, #fef3c7 100%); border: 1px solid #f59e0b; padding: 8px 16px; border-radius: 999px;">
-            <svg width="20" height="20" viewBox="0 0 24 24" fill="#f59e0b" stroke="#b45309" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/><path d="m9 12 2 2 4-4" stroke="#78350f" fill="none" stroke-width="2"/></svg>
-            <span style="font-size: 13px; font-weight: 700; color: #78350f;">TooEarly Ventures</span>
-            <span style="font-size: 12px; font-weight: 600; color: #92400e; border-left: 1px solid #f59e0b; padding-left: 10px;">Programme Participant</span>
-          </div>
-        </div>
-      </div>
+    <section id="practice-hub" style="padding: 80px 20px; background: #f8faf8; text-align: center;">
+  <div style="max-width: 960px; margin: 0 auto;">
+    <span style="font-size: 12px; font-weight: 700; letter-spacing: 1.5px; color: #1a4d34; text-transform: uppercase;">Practice Over Theory</span>
+    <h2 style="font-family: Georgia, serif; font-size: 38px; color: #0b2b1d; margin: 12px 0;">Two Ways to Practice</h2>
+    <p style="color: #4b5563; max-width: 580px; margin: 0 auto 30px;">Pick a real-world scenario below and see how Valmius evaluates responses on Compassion, Ownership, and Clarity.</p>
+
+    <!-- Scenario Tabs -->
+    <div style="display: flex; justify-content: center; gap: 10px; flex-wrap: wrap; margin-bottom: 24px;">
+      <button onclick="setScenario(0)" id="tab-0" style="padding: 10px 18px; border-radius: 999px; border: 1px solid #0b2b1d; background: #0b2b1d; color: #fff; font-weight: 600; cursor: pointer;">E-Commerce · Late Gift</button>
+      <button onclick="setScenario(1)" id="tab-1" style="padding: 10px 18px; border-radius: 999px; border: 1px solid #d1d5db; background: #fff; color: #374151; font-weight: 600; cursor: pointer;">SaaS · Billing Dispute</button>
+      <button onclick="setScenario(2)" id="tab-2" style="padding: 10px 18px; border-radius: 999px; border: 1px solid #d1d5db; background: #fff; color: #374151; font-weight: 600; cursor: pointer;">B2B · Angry Escalation</button>
     </div>
 
-    <div style="text-align: center;">
-      <h2 style="font-size: 28px; font-weight: 700; color: #0f172a; margin-bottom: 10px;">Three Skills We Build</h2>
-      <p style="font-size: 15px; color: #475569; max-width: 600px; margin: 0 auto 30px;">CS Without Fluff focuses on practical habits your team can use on their very next call.</p>
-      <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(260px, 1fr)); gap: 20px; text-align: left;">
-        <div style="background: #ffffff; border: 1px solid #e2e8f0; border-radius: 12px; padding: 24px;">
-          <h3 style="font-size: 18px; font-weight: 700; color: #0f172a; margin: 0 0 8px;">01. Compassion</h3>
-          <p style="font-size: 14px; color: #475569; line-height: 1.5; margin: 0;">Understanding the person behind the problem, not just closing a ticket with scripted apologies.</p>
+    <!-- Main Card -->
+    <div style="background: #fff; border-radius: 16px; box-shadow: 0 12px 32px rgba(11,43,29,0.08); padding: 32px; text-align: left; border: 1px solid #e5e7eb;">
+      <div style="background: #f3f6f4; border-left: 4px solid #65a30d; border-radius: 8px; padding: 18px 20px; margin-bottom: 20px;">
+        <div id="sc-label" style="font-size: 11px; font-weight: 700; color: #be123c; text-transform: uppercase; letter-spacing: 0.8px; margin-bottom: 6px;">Customer Message · E-Commerce</div>
+        <div id="sc-text" style="font-size: 17px; color: #111827; font-weight: 500;">"My order still hasn't arrived and it was supposed to be a birthday gift for tomorrow. Can you check the status?"</div>
+      </div>
+
+      <textarea id="agent-reply" rows="4" placeholder="Write your response acknowledging the impact and taking ownership..." style="width: 100%; padding: 14px; border-radius: 10px; border: 1px solid #d1d5db; font-size: 15px; box-sizing: border-box; resize: vertical; outline: none;"></textarea>
+
+      <div style="display: flex; justify-content: space-between; align-items: center; margin-top: 16px; flex-wrap: wrap; gap: 12px;">
+        <span style="font-size: 13px; color: #6b7280;">Evaluated on <strong>Compassion</strong>, <strong>Ownership</strong>, and <strong>Explaining the Why</strong>.</span>
+        <button onclick="evaluatePractice()" style="background: #0b2b1d; color: #fff; border: none; padding: 12px 24px; border-radius: 8px; font-weight: 600; cursor: pointer;">Evaluate Response →</button>
+      </div>
+
+      <!-- Instant Feedback Box -->
+      <div id="feedback-box" style="display: none; margin-top: 24px; padding-top: 24px; border-top: 1px solid #e5e7eb;">
+        <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(180px, 1fr)); gap: 16px; margin-bottom: 16px;">
+          <div style="background: #f9fafb; padding: 14px; border-radius: 10px;">
+            <div style="display:flex; justify-content:space-between; font-size:13px; font-weight:600; color:#111827;"><span>Compassion</span><span id="sc-comp">90%</span></div>
+            <div style="height:6px; background:#e5e7eb; border-radius:4px; margin-top:8px;"><div id="bar-comp" style="height:100%; width:90%; background:#65a30d; border-radius:4px;"></div></div>
+          </div>
+          <div style="background: #f9fafb; padding: 14px; border-radius: 10px;">
+            <div style="display:flex; justify-content:space-between; font-size:13px; font-weight:600; color:#111827;"><span>Ownership</span><span id="sc-own">85%</span></div>
+            <div style="height:6px; background:#e5e7eb; border-radius:4px; margin-top:8px;"><div id="bar-own" style="height:100%; width:85%; background:#0b2b1d; border-radius:4px;"></div></div>
+          </div>
+          <div style="background: #f9fafb; padding: 14px; border-radius: 10px;">
+            <div style="display:flex; justify-content:space-between; font-size:13px; font-weight:600; color:#111827;"><span>Clarity & Next Step</span><span id="sc-clar">88%</span></div>
+            <div style="height:6px; background:#e5e7eb; border-radius:4px; margin-top:8px;"><div id="bar-clar" style="height:100%; width:88%; background:#16a34a; border-radius:4px;"></div></div>
+          </div>
         </div>
-        <div style="background: #ffffff; border: 1px solid #e2e8f0; border-radius: 12px; padding: 24px;">
-          <h3 style="font-size: 18px; font-weight: 700; color: #0f172a; margin: 0 0 8px;">02. Ownership</h3>
-          <p style="font-size: 14px; color: #475569; line-height: 1.5; margin: 0;">Taking responsibility for moving the conversation forward instead of hiding behind rigid processes.</p>
-        </div>
-        <div style="background: #ffffff; border: 1px solid #e2e8f0; border-radius: 12px; padding: 24px;">
-          <h3 style="font-size: 18px; font-weight: 700; color: #0f172a; margin: 0 0 8px;">03. Explaining the Why</h3>
-          <p style="font-size: 14px; color: #475569; line-height: 1.5; margin: 0;">Helping customers clearly understand the reasoning behind a decision, delay, or company policy.</p>
+        <div id="coaching-tip" style="background: #ecfdf5; color: #065f46; padding: 14px 16px; border-radius: 8px; font-size: 14px;">
+          <strong>Valmius Coaching Tip:</strong> Great empathy! Next time, state the exact time window when you will follow up with the courier update so the customer feels in control.
         </div>
       </div>
     </div>
@@ -697,6 +697,7 @@
     </script>
 </body>
 </html>
+
 
 
 
