@@ -693,8 +693,81 @@
             }
         }
     </script>
+<!-- Legal (EU / GDPR) Interactive Modal -->
+<div id="legal-modal" style="display: none; position: fixed; inset: 0; background: rgba(15, 23, 42, 0.72); backdrop-filter: blur(4px); z-index: 9999; align-items: center; justify-content: center; padding: 16px;">
+  <div style="background: #ffffff; color: #0f172a; max-width: 640px; width: 100%; max-height: 82vh; overflow-y: auto; border-radius: 16px; border: 1.5px solid #f59e0b; padding: 28px; box-shadow: 0 24px 60px rgba(15, 23, 42, 0.35); position: relative; text-align: left;">
+    <button id="legal-modal-close" aria-label="Close legal notice" style="position: absolute; top: 16px; right: 16px; background: #f1f5f9; border: none; border-radius: 999px; width: 32px; height: 32px; font-size: 18px; font-weight: 700; color: #0f172a; cursor: pointer;">×</button>
+    <div style="font-size: 11px; font-weight: 800; letter-spacing: 0.12em; text-transform: uppercase; color: #b45309; margin-bottom: 6px;">Valmius · EU / GDPR Legal Notice</div>
+    <h3 id="legal-modal-title" style="font-size: 24px; font-weight: 800; margin: 0 0 14px 0; color: #0f172a;"></h3>
+    <div id="legal-modal-body" style="font-size: 14px; line-height: 1.65; color: #334155;"></div>
+    <div style="margin-top: 20px; padding-top: 14px; border-top: 1px solid #e2e8f0; font-size: 12px; color: #64748b;">
+      Last updated: December 2026 · Tallinn, Estonia
+    </div>
+  </div>
+</div>
+
+<script>
+(function() {
+  var legalDocs = {
+    privacy: {
+      title: "Privacy Policy (GDPR)",
+      body: "<p><strong>Data Controller:</strong> Valmius, Tallinn, Estonia (Founder: Irina Vakhtangishvili).</p>" +
+            "<p><strong>What We Collect:</strong> We only collect personal data that you voluntarily provide when contacting us (such as your name, work email, company, and message).</p>" +
+            "<p><strong>Purpose & Legal Basis:</strong> Under EU GDPR Article 6(1)(b) and 6(1)(f), we process your information solely to respond to inquiries, schedule customer experience training sessions, and deliver requested services.</p>" +
+            "<p><strong>Your Rights:</strong> You have the right to access, rectify, erase, or restrict processing of your personal data at any time. We do not sell or share your personal data with third-party advertisers.</p>" +
+            "<p><strong>Contact:</strong> To exercise your GDPR rights, reach out through the contact form on this page.</p>"
+    },
+    terms: {
+      title: "Terms of Service",
+      body: "<p><strong>1. Services:</strong> Valmius provides B2B SaaS and customer experience (CX) training programs, workshops, and practical skill-building resources.</p>" +
+            "<p><strong>2. Intellectual Property:</strong> All training frameworks (including <em>CS Without Fluff</em>), visual designs, practice scenarios, and written materials on this website are the property of Valmius and may not be reproduced without written permission.</p>" +
+            "<p><strong>3. Interactive Practice Tool:</strong> The practice scenarios on this site are provided for educational demonstration purposes only.</p>" +
+            "<p><strong>4. Governing Law:</strong> These terms are governed by the laws of Estonia and applicable European Union regulations.</p>"
+    },
+    cookies: {
+      title: "Cookie Policy",
+      body: "<p><strong>Minimal & Privacy-First:</strong> Valmius uses a privacy-first approach and does not deploy invasive advertising or cross-site tracking cookies.</p>" +
+            "<p><strong>Essential Functionality:</strong> Only strictly necessary technical storage may be used to ensure the website loads smoothly and remains secure.</p>" +
+            "<p><strong>Third-Party Links:</strong> If you navigate to external platforms (such as LinkedIn or scheduling tools), their respective cookie and privacy policies will apply.</p>" +
+            "<p><strong>Managing Cookies:</strong> You can manage or clear cookies at any time directly through your browser settings.</p>"
+    }
+  };
+
+  var modal = document.getElementById("legal-modal");
+  var titleEl = document.getElementById("legal-modal-title");
+  var bodyEl = document.getElementById("legal-modal-body");
+  var closeBtn = document.getElementById("legal-modal-close");
+
+  function openLegal(type) {
+    var doc = legalDocs[type];
+    if (!doc) return;
+    titleEl.textContent = doc.title;
+    bodyEl.innerHTML = doc.body;
+    modal.style.display = "flex";
+  }
+
+  function closeLegal() {
+    modal.style.display = "none";
+  }
+
+  if (closeBtn) closeBtn.addEventListener("click", closeLegal);
+  if (modal) modal.addEventListener("click", function(e) { if (e.target === modal) closeLegal(); });
+
+  document.querySelectorAll("a, button").forEach(function(el) {
+    var text = (el.textContent || "").trim().toLowerCase();
+    if (text === "privacy policy") {
+      el.addEventListener("click", function(e) { e.preventDefault(); openLegal("privacy"); });
+    } else if (text === "terms of service") {
+      el.addEventListener("click", function(e) { e.preventDefault(); openLegal("terms"); });
+    } else if (text === "cookie policy") {
+      el.addEventListener("click", function(e) { e.preventDefault(); openLegal("cookies"); });
+    }
+  });
+})();
+</script>
 </body>
 </html>
+
 
 
 
